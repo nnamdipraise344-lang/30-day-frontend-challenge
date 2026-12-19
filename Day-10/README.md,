@@ -1,0 +1,30 @@
+Day 10 Challenge – My CV Website
+
+About the Project
+
+This is my personal CV website, created as part of the 30-Day Frontend Development Challenge.
+
+Technologies Used
+
+- HTML
+- CSS 3
+
+What I Learned
+
+- How to link an external CSS stylesheet.
+- Inline, internal and external CSS.
+- Element selectors.
+- Class and ID selectors.
+- Group and descendant selectors.
+- How to use Chrome DevTools to inspect elements and test CSS changes.
+
+Project Structure
+
+- index.html – Home page
+- Pages – Education and Contact pages
+- CSS – Contains style.css
+- Media – Contains images, audio and video files.
+
+Author
+
+Nnamdi Praise Lotanna

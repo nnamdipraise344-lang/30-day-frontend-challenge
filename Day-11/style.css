@@ -1,0 +1,46 @@
+h1 {
+  color: blue;
+  font-size: 30px;
+}
+.heading {
+    color: green;
+}
+#title {
+    color: red;
+    font-size: 20px;
+}
+.heading {
+    color: blue;
+}
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+h1 {
+    color: blue;
+    font-size: 30px;
+}
+
+.heading {
+    color: purple;
+}
+
+.heading {
+    color: brown;
+}
+
+
+#title {
+    color: purple;
+}
+
+body {
+    color: darkblue;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    border: 2px solid black;
+}

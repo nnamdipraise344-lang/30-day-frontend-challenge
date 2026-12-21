@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f9fafb;
+    line-height: 1.5;
+}
+.navbar {  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: skyblue;
+    border-radius: 8px;
+    color: aliceblue;
+}
+.logo {
+    font-weight: 700;
+    text-decoration: none;
+    color: #111827;
+}
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 32px 24px;
+    background: papayawhip;
+}
+.service-card {
+    flex: 1 1 250px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+}
+.service-card h2 {
+    margin-bottom: 8px;
+    font-size: 1.25rem;
+}
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    padding: 24px;
+    text-align: center;
+    background:#eef2ff ;
+}
+.practice-section {
+    padding: 24px;
+}
+.practice-section h2{
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+.practice {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    min-height: 140px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px dashed #9ca3af;
+}
+.box {
+    flex: 0 0 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60px;
+    color: blue;
+    font-weight: 700;
+    border-radius: 6px;
+}
+.box-1 {
+    background: #ef4444;
+}
+.box-2 {
+    background: #f59e0b;
+}
+.box-3 {
+    background: #10b981;
+}
+.box-4 {
+    background: #3b82f6;
+}
+.top {
+    background-color: skyblue;
+    padding: 12px 24px;
+    color: #ffffff;
+    border-radius: 6px;
+    font-weight: 700;
+}

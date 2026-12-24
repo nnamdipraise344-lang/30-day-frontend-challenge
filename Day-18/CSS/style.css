@@ -1,0 +1,105 @@
+body {
+    background-color: var(--bg);
+    font-family: Roboto, sans-serif;
+}
+h1 {
+    color: blue;
+}
+p {
+    color: red;
+    font-size: 20px;
+}
+a{
+    color: green;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+}
+#main-title {
+    color: navy;
+    text-align: center;
+     font-weight: bold;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 2rem;
+}
+h1, h2 {
+    font-family: Poppins, sans-serif;
+}
+nav a {
+    text-decoration: none;
+    color: purple;
+}
+h1 {
+    color: hsl(240, 100%, 50%);
+    letter-spacing: normal;
+}
+h1 {
+    color: black;
+    letter-spacing: 18px;
+}
+h1 {
+    color: aquamarine;
+    letter-spacing: 40px;
+}
+h1 {
+    color: blueviolet;
+    letter-spacing: 20px;
+}
+h1 {
+    color: var(--primary);
+    letter-spacing: 2px;
+}
+h2 {
+    color: rgb(23, 88, 183);
+    text-transform: uppercase;
+}
+p {
+    color: var(--text);
+    line-height: 1.6;
+}
+header {
+    color: white;
+    background-size: cover;
+    background-position: center;
+    background-image: url("../Media/ME.jpeg");
+    padding: 40px;
+}
+nav a {
+    display: inline-block;
+    transition: color 0.3s ease,transform 0.3s ease;
+}
+nav a:hover {
+    color: orangered;
+    transform: translateY(-4px);
+}
+nav a:focus-visible {
+    outline: 3px solid purple;
+    outline-offset: 2px;
+}
+:root {
+    --primary: #1758b7;
+    --accent: #ffad2e;
+    --text: #1a1a1a;
+    --bg: #ffffff;
+}
+.profile-card {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: var(--bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.profile-card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0, 8px, 20px rgba(0, 0, 0, 0.15);
+}
